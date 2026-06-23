@@ -1,0 +1,154 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+:root {
+    --red: #e23744;
+    --dark-red: #c81e2b;
+    --white: #ffffff;
+}
+
+/* HEADER ON TOP OF BACKGROUND */
+header {
+    position: absolute;
+    top: 0;
+    width: 100%;
+    padding: 18px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 10;
+}
+
+/* Logo */
+.logo img {
+    width: 120px;
+}
+
+/* Nav links */
+header ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+header ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+/* Hover effect */
+header ul li a:hover {
+    color: #ffd2d6;
+}
+header ul li a {
+    color: white;
+    padding: 8px 14px;
+    border-radius: 6px;
+}
+
+header ul li a:hover {
+    background: rgba(255,255,255,0.2);
+}
+
+
+/* HERO SECTION WITH BACKGROUND */
+.hero {
+    min-height: 100vh;
+    text-align: center;
+    padding-top: 180px;
+    color: white;
+    background: url("../img/bg.png") center/cover no-repeat;
+    position: relative;
+}
+
+/* Red overlay */
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(226, 55, 69, 0);
+}
+
+.hero * {
+    position: relative;
+}
+
+.hero img {
+    width: 150px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* LOCATIONS SECTION */
+.locations {
+    padding: 60px 20px;
+    text-align: center;
+    background: #fff5f6;
+}
+
+.locations h2 {
+    color: var(--red);
+    margin-bottom: 20px;
+}
+
+.locations p {
+    max-width: 800px;
+    margin: 10px auto;
+    font-size: 17px;
+    color: #333;
+}
+
+/* DELIVERY SECTION */
+.delivery {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.delivery h2 {
+    color: var(--red);
+    margin-bottom: 40px;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    width: 250px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card h3 {
+    color: var(--red);
+    margin-bottom: 10px;
+}
+
+/* Footer */
+footer {
+    background: var(--red);
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
